@@ -1,0 +1,25 @@
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
+
+# secrets and local config
+.env
+.env.*
+!.env.example
+.dev.vars
+*.pem
+
+# local working state, never committed
+.claude/
+
+# local state
+.wrangler/
+.cache/
+*.sqlite
+*.sqlite-journal
+/runs/
+/transcripts/
+
+# checked-out eval repos never live in this repo
+datasets/.checkouts/

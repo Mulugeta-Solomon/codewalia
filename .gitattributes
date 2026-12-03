@@ -1,0 +1,5 @@
+# One line ending in the repository, whatever the machine. The maintainer develops on Windows; CI runs on Linux too.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.sqlite binary

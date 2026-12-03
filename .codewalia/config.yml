@@ -1,0 +1,24 @@
+# codewalia's own review settings for this repository. Format: docs/spec.md, "Repo configuration".
+version: 1
+review:
+  on_open: true
+  on_push: false
+  depth: standard
+  max_comments: 8
+  min_severity: medium
+ignore:
+  - "**/*.lock"
+  - "dist/**"
+  - "**/*.generated.*"
+  - "pnpm-lock.yaml"
+  # Third-party text (eval cases, fixture content). It must never reach a reviewer
+  # that runs on this repository.
+  - "datasets/**"
+  - "packages/test-fixtures/**"
+categories:
+  style: off
+  doc_defect: summary
+verify:
+  execute: false
+budget:
+  per_review_usd: 1.00

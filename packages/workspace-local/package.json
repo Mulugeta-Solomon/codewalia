@@ -1,0 +1,21 @@
+{
+  "name": "@codewalia/workspace-local",
+  "version": "0.0.0",
+  "description": "Workspace over a local checkout (Phase 0).",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@codewalia/core": "workspace:*"
+  }
+}

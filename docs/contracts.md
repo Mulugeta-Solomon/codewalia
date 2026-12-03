@@ -307,7 +307,7 @@ All from the spec. They live in `packages/core/src/limits.ts` as named constants
 | `git_show` lines | 400 |
 | Tool `exec` timeout | 30 s |
 | Clone `exec` timeout | 120 s |
-| `rules.md` size | 8 KB |
+| `rules.md` size | 8 KiB |
 
 ## Budgets
 
